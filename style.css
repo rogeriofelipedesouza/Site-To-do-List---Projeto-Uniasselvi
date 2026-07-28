@@ -1,0 +1,152 @@
+body {
+  background: linear-gradient(to right, #AFEEEE, #E6E6FA);
+  min-height: 100vh;
+  background-size: cover;
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh
+}
+
+nav{
+  background: #AFEEEE;
+  padding: 10px 20px;
+  box-sizing: border-box;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.marca{
+    display: flex;
+    align-items: center; /* centraliza verticalmente */
+    gap: 10px;
+}
+
+.logo{
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.logo:hover{
+    color: #006400;
+}
+
+.marca span{
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+}
+
+nav ul{
+  list-style: none;
+  margin: 0px;
+  padding: 0px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav a{
+  color: black;
+  text-decoration: none;
+  font-size: 18px;
+  font-family: sans-serif;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: white
+}
+
+h1{
+  text-align: center;
+  color: #483D8B;
+  font-family: sans-serif;
+}
+h2 {
+  text-align: center;
+  color: #6A5ACD;
+  font-family: sans-serif;
+}
+
+.conteudo{
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+p {
+  text-align: center;
+  line-height: 1.6;
+  font-size: 20px;
+  font-family: sans-serif;
+}
+
+input {
+  text-align: center;
+  width: 30vw;
+  padding: 8px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+  font-family: sans-serif;
+}
+
+input:focus{
+    border-color: #4f46e5;
+    box-shadow: 0 0 8px rgba(79,70,229,0.3);
+}
+
+button {
+  text-align: center;
+  background-color: #006400;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: sans-serif;
+}
+
+button:hover {
+  background-color: #3730a3;
+  transform: scale(1.03);
+}
+
+.todo-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+#taskList li, #completedList li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-top: 10px;
+    background: white;
+    border-radius: 10px;
+    list-style: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.concluida span {
+    text-decoration: line-through;
+    color: #888; /* Opcional: deixa o texto cinza para dar mais destaque de concluído */
+}
+
+html{
+    scroll-behavior: smooth;
+}
