@@ -2,7 +2,7 @@
 
 ## 📖 Sobre o projeto
 
-O To-do List foi criado para que o usúario registre tarefas do dia-a-dia. O sistema permite cadastrar, editar, concluir e exxcluir tarefas, além de armazenar as informações localmente através da API LocalStorage do navegador
+O To-do List foi criado para que o usuário registre tarefas do dia-a-dia. O sistema permite cadastrar, editar, concluir e excluir tarefas, além de armazenar as informações localmente através da API LocalStorage do navegador
 
 ## 🎯 Objetivo
 
@@ -16,7 +16,7 @@ Permite adicionar novas tarefas através de um campo de texto.
 
 ### Listagem de Tarefas
 
-Exibe todas as tarefas cadastradas pelo usúario.
+Exibe todas as tarefas cadastradas pelo usuário.
 
 ### Edição de Tarefas
 
